@@ -5,3 +5,20 @@
 ### this is third header
 
 [baidu](www.baidu.com)
+
+_Itali_
+
+**Bold**
+
+`I am code`
+
+> I am quote
+
+horizontal line
+***
+
+unordered list
+* 
+
+ordered list
+1. 
